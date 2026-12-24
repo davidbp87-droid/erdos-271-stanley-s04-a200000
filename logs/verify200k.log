@@ -1,0 +1,6 @@
+rebuild j=50000 t=25.4s
+rebuild j=100000 t=179.2s
+rebuild j=150000 t=528.2s
+rebuild j=200000 t=711.0s
+pair endpoints marked: 15381582912, rebuild t=710.98s
+CERTIFICATE PASS n=200001 a_K=1333042839 pairs=15381582912 t=717.77s

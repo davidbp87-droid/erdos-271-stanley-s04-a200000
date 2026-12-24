@@ -1,0 +1,24 @@
+j=20000 a=14757568 t=6.9s
+done K=20000 a_K=14757568 t=6.89s
+a_20000=14757568
+prefix hash matches Erdős Problem a Day report/271
+pair endpoints marked: 114500544, rebuild t=9.21s
+CERTIFICATE PASS n=20001 a_K=14757568 pairs=114500544 t=10.41s
+oracle a_2000=262751
+ORACLE MATCHES marking generator to K=2000
+original (expect PASS) exit 0 pair endpoints marked: 1372251, rebuild t=0.06s
+a_1000 += 1 (expect FAIL) exit 1 FAIL a_1000=64598 is covered (3-AP)
+a_1000 -= 1 (expect FAIL) exit 1 FAIL a_1000=64596 is covered (3-AP)
+delete a_1000 (expect FAIL) exit 1 FAIL c=64597 omitted but not covered (greedy would take it)
+a_1500 := a_1499+1 (expect FAIL) exit 1 FAIL a_1500=145244 is covered (3-AP)
+seed a_1=5 (expect FAIL) exit 1 FAIL seed
+a_2000 += 2 (expect FAIL) exit 1 FAIL a_2000=262753 is covered (3-AP)
+NEGATIVE CONTROLS PASS
+rebuild j=50000 t=33.6s
+rebuild j=100000 t=208.8s
+rebuild j=150000 t=531.6s
+rebuild j=200000 t=1191.5s
+pair endpoints marked: 15381582912, rebuild t=1191.50s
+CERTIFICATE PASS n=200001 a_K=1333042839 pairs=15381582912 t=1290.00s
+analysis reproduces
+ALL CHECKS PASS
